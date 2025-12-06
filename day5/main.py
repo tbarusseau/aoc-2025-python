@@ -1,6 +1,3 @@
-from re import I
-
-
 input = open("input.txt", "r").read().strip()
 
 
